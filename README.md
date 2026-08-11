@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Moiz 👋</h1>
 
 <div align="center">
-  <p>🧑‍💻 <b>Lead Engineer</b> @ Clinify | 🎓 <b>CS Student</b> @ FAST NUCES</p>
+  <p>🧑‍💻 <b>Lead Engineer</b> @ DESMOSANA | 🎓 <b>CS Senior</b> @ FAST NUCES</p>
   <p>🚀 Currently building scalable SaaS architectures and exploring AI/ML integration.</p>
   <p>⚡ Fun fact: I love binge-watching movies and series in my downtime.</p>
 </div>
